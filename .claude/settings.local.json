@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/eddie boss/Downloads/**)",
+      "Bash(unzip -p nursery_roadmap.docx docProps/app.xml)",
+      "Bash(composer require *)"
+    ]
+  }
+}
